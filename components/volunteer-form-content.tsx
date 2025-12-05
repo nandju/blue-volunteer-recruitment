@@ -194,7 +194,7 @@ export default function VolunteerFormContent() {
 
   return (
     <div className="w-full max-w-2xl animate-fade-in-up">
-      <div className="rounded-3xl bg-card shadow-2xl p-8 md:p-12">
+      <div className="rounded-3xl bg-card/95 shadow-2xl p-8 md:p-12">
         {/* Header */}
         <div className="mb-8 text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-primary mb-2">Rejoignez BLUE</h1>

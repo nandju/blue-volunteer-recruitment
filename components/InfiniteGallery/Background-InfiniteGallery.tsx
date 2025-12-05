@@ -18,7 +18,7 @@ export default function BackgroundInfiniteGallery() {
 			<div className="absolute inset-0 flex items-center justify-center">
 				<InfiniteGallery
 					images={sampleImages}
-					speed={3.0}
+					speed={8.0}
 					zSpacing={3}
 					visibleCount={12}
 					falloff={{ near: 0.8, far: 14 }}
